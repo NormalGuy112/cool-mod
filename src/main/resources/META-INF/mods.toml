@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="skyfleet"
+version="0.1.0"
+displayName="SkyFleet"
+description="Floating airships and a sky rifle."
+[[dependencies.skyfleet]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.skyfleet]]
+modId="tacz"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.skyfleet]]
+modId="superbwarfare"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
